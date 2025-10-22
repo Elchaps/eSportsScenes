@@ -1,5 +1,6 @@
 import { Trophy, Globe, Gamepad2 } from "lucide-react";
 import { Card } from "@/components/ui/card";
+import { TriangleSymbol, CircleSymbol, SquareSymbol } from "./PlayStationSymbols";
 
 export default function AboutSection() {
   const features = [
@@ -25,6 +26,13 @@ export default function AboutSection() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(0,200,255,0.08),transparent_50%)]"></div>
       <div className="absolute top-1/2 left-0 w-1/2 h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
       <div className="absolute top-1/4 right-0 w-1/3 h-px bg-gradient-to-r from-transparent via-purple/20 to-transparent"></div>
+      
+      <div className="absolute top-10 right-10 opacity-10">
+        <TriangleSymbol className="text-primary" size={80} />
+      </div>
+      <div className="absolute bottom-20 left-10 opacity-10">
+        <SquareSymbol className="text-gold" size={70} />
+      </div>
       
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center mb-16">

@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { Trophy } from "lucide-react";
+import { Trophy, Gamepad2 } from "lucide-react";
 import africaMapImage from "@assets/generated_images/Africa_map_neon_network_b623f2ff.png";
+import { TriangleSymbol, CircleSymbol, CrossSymbol, SquareSymbol } from "./PlayStationSymbols";
 
 interface HeroSectionProps {
   onJoinWaitlist: () => void;
@@ -20,6 +21,19 @@ export default function HeroSection({ onJoinWaitlist }: HeroSectionProps) {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_60%,rgba(187,107,217,0.1),transparent_40%)]"></div>
       <div className="absolute top-0 left-1/4 w-px h-full bg-gradient-to-b from-transparent via-primary/30 to-transparent"></div>
       <div className="absolute top-0 right-1/3 w-px h-full bg-gradient-to-b from-transparent via-purple/20 to-transparent"></div>
+      
+      <div className="absolute top-20 left-10 opacity-20 animate-pulse">
+        <TriangleSymbol className="text-primary" size={60} />
+      </div>
+      <div className="absolute top-40 right-20 opacity-20 animate-pulse" style={{ animationDelay: '0.5s' }}>
+        <CircleSymbol className="text-gold" size={50} />
+      </div>
+      <div className="absolute bottom-40 left-20 opacity-20 animate-pulse" style={{ animationDelay: '1s' }}>
+        <CrossSymbol className="text-purple" size={55} />
+      </div>
+      <div className="absolute bottom-20 right-40 opacity-20 animate-pulse" style={{ animationDelay: '1.5s' }}>
+        <SquareSymbol className="text-primary" size={45} />
+      </div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/40 bg-gradient-to-r from-primary/5 via-purple/5 to-gold/5 mb-8 backdrop-blur-sm shadow-lg shadow-primary/10">
@@ -63,7 +77,10 @@ export default function HeroSection({ onJoinWaitlist }: HeroSectionProps) {
           <div className="flex flex-wrap items-center justify-center gap-8 opacity-40">
             <div className="text-2xl font-bold text-foreground/80">MTN</div>
             <div className="text-2xl font-bold text-foreground/80">Red Bull</div>
-            <div className="text-2xl font-bold text-foreground/80">PlayStation</div>
+            <div className="flex items-center gap-2">
+              <Gamepad2 className="w-6 h-6 text-primary" />
+              <div className="text-2xl font-bold text-foreground/80">PlayStation</div>
+            </div>
             <div className="text-2xl font-bold text-foreground/80">Twitch</div>
             <div className="text-2xl font-bold text-foreground/80">YouTube Gaming</div>
           </div>

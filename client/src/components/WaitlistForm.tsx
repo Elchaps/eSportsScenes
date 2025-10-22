@@ -12,8 +12,9 @@ import {
   FormLabel,
   FormMessage,
 } from "@/components/ui/form";
-import { Rocket } from "lucide-react";
+import { Rocket, Gamepad2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { TriangleSymbol, CircleSymbol, CrossSymbol, SquareSymbol } from "./PlayStationSymbols";
 
 export default function WaitlistForm() {
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -53,6 +54,19 @@ export default function WaitlistForm() {
       <div className="absolute top-1/4 left-1/4 w-1/2 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
       <div className="absolute top-3/4 right-1/4 w-1/2 h-px bg-gradient-to-r from-transparent via-gold/30 to-transparent"></div>
       
+      <div className="absolute top-10 left-10 opacity-10 animate-pulse">
+        <TriangleSymbol className="text-primary" size={70} />
+      </div>
+      <div className="absolute top-20 right-10 opacity-10 animate-pulse" style={{ animationDelay: '0.7s' }}>
+        <CircleSymbol className="text-gold" size={65} />
+      </div>
+      <div className="absolute bottom-20 left-20 opacity-10 animate-pulse" style={{ animationDelay: '1.2s' }}>
+        <CrossSymbol className="text-purple" size={60} />
+      </div>
+      <div className="absolute bottom-10 right-20 opacity-10 animate-pulse" style={{ animationDelay: '1.8s' }}>
+        <SquareSymbol className="text-primary" size={75} />
+      </div>
+      
       <div className="max-w-2xl mx-auto relative z-10">
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 mb-4">
@@ -77,7 +91,10 @@ export default function WaitlistForm() {
                 name="playstationUsername"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel className="font-heading text-sm uppercase tracking-wide">PlayStation Username</FormLabel>
+                    <FormLabel className="font-heading text-sm uppercase tracking-wide flex items-center gap-2">
+                      <Gamepad2 className="w-4 h-4 text-primary" />
+                      PlayStation Username
+                    </FormLabel>
                     <FormControl>
                       <Input 
                         {...field} 

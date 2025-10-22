@@ -1,5 +1,6 @@
 import { SiInstagram, SiTiktok, SiTwitch, SiYoutube, SiX } from "react-icons/si";
-import { Mail } from "lucide-react";
+import { Mail, Gamepad2 } from "lucide-react";
+import { TriangleSymbol, CircleSymbol, CrossSymbol, SquareSymbol } from "./PlayStationSymbols";
 
 export default function Footer() {
   const socialLinks = [
@@ -64,12 +65,21 @@ export default function Footer() {
         </div>
         
         <div className="pt-8 border-t border-border/50">
-          <p className="text-center font-heading text-lg font-bold mb-4 text-gold">
-            One Continent. One Champion.
-          </p>
-          <p className="text-center text-xs text-muted-foreground">
-            Potential Partners: Red Bull | MTN | PlayStation | Twitch | YouTube Gaming
-          </p>
+          <div className="flex items-center justify-center gap-4 mb-4">
+            <TriangleSymbol className="text-primary/40" size={20} />
+            <CircleSymbol className="text-gold/40" size={20} />
+            <p className="text-center font-heading text-lg font-bold text-gold">
+              One Continent. One Champion.
+            </p>
+            <CrossSymbol className="text-purple/40" size={20} />
+            <SquareSymbol className="text-primary/40" size={20} />
+          </div>
+          <div className="flex items-center justify-center gap-2 mb-2">
+            <Gamepad2 className="w-4 h-4 text-primary/60" />
+            <p className="text-center text-xs text-muted-foreground">
+              Potential Partners: Red Bull | MTN | PlayStation | Twitch | YouTube Gaming
+            </p>
+          </div>
         </div>
       </div>
     </footer>

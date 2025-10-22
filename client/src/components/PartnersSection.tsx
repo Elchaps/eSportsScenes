@@ -1,12 +1,19 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { Mail } from "lucide-react";
+import { Mail, Gamepad2 } from "lucide-react";
+import { SquareSymbol, TriangleSymbol } from "./PlayStationSymbols";
 
 export default function PartnersSection() {
   const partners = [
-    "MTN", "Red Bull", "PlayStation", 
-    "YouTube Gaming", "Twitch", "Nando's",
-    "Intel", "KFC", "Heineken"
+    { name: "MTN", hasIcon: false },
+    { name: "Red Bull", hasIcon: false },
+    { name: "PlayStation", hasIcon: true },
+    { name: "YouTube Gaming", hasIcon: false },
+    { name: "Twitch", hasIcon: false },
+    { name: "Nando's", hasIcon: false },
+    { name: "Intel", hasIcon: false },
+    { name: "KFC", hasIcon: false },
+    { name: "Heineken", hasIcon: false }
   ];
 
   return (
@@ -15,6 +22,13 @@ export default function PartnersSection() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(255,200,0,0.08),transparent_60%)]"></div>
       <div className="absolute top-1/3 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
       <div className="absolute top-2/3 right-0 w-2/3 h-px bg-gradient-to-r from-transparent via-gold/20 to-transparent"></div>
+      
+      <div className="absolute top-10 left-10 opacity-10">
+        <SquareSymbol className="text-primary" size={100} />
+      </div>
+      <div className="absolute bottom-10 right-10 opacity-10">
+        <TriangleSymbol className="text-gold" size={95} />
+      </div>
       
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center mb-16">
@@ -34,9 +48,10 @@ export default function PartnersSection() {
               className="p-8 bg-card/15 backdrop-blur-md border border-primary/30 hover-elevate active-elevate-2 transition-all duration-300 group relative overflow-hidden shadow-lg shadow-primary/5"
             >
               <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-purple/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="flex items-center justify-center h-20 relative z-10">
+              <div className="flex items-center justify-center gap-3 h-20 relative z-10">
+                {partner.hasIcon && <Gamepad2 className="w-6 h-6 text-primary opacity-70 group-hover:opacity-100 transition-opacity" />}
                 <span className="font-heading text-xl sm:text-2xl font-bold text-muted-foreground/70 group-hover:text-foreground group-hover:scale-110 transition-all duration-300">
-                  {partner}
+                  {partner.name}
                 </span>
               </div>
             </Card>

@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Heart, Users, Award, Lightbulb, Zap } from "lucide-react";
+import { CircleSymbol, CrossSymbol } from "./PlayStationSymbols";
 
 export default function CoreValuesSection() {
   const values = [
@@ -39,6 +40,13 @@ export default function CoreValuesSection() {
     <section className="py-24 px-4 sm:px-6 lg:px-8 bg-card/10 relative overflow-hidden" data-testid="section-core-values">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(187,107,217,0.08),transparent_60%)]"></div>
       <div className="absolute top-0 left-1/2 w-px h-full bg-gradient-to-b from-transparent via-purple/20 to-transparent"></div>
+      
+      <div className="absolute top-20 left-20 opacity-10">
+        <CircleSymbol className="text-gold" size={90} />
+      </div>
+      <div className="absolute bottom-20 right-20 opacity-10">
+        <CrossSymbol className="text-purple" size={85} />
+      </div>
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center mb-16">
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold mb-4 uppercase tracking-tight">
