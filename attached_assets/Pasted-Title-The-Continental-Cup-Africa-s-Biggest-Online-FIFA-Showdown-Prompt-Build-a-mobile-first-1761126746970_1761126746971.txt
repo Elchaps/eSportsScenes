@@ -1,0 +1,132 @@
+Title:
+🏆 The Continental Cup — Africa’s Biggest Online FIFA Showdown
+
+Prompt:
+
+Build a mobile-first, futuristic landing page for an online FIFA tournament called The Continental Cup, powered by eSportsScenes.
+
+🎮 The design should feel electric, cinematic, and futuristic, combining African digital culture with an esports vibe — dark background, neon blue/gold gradients, glowing patterns, and holographic UI cards.
+
+⚡️ Goal of the Page:
+Hype up the tournament and get players to join the waiting list by entering their:
+
+PlayStation Username
+
+Full Name
+
+Email Address
+
+Phone Number
+
+1️⃣ Hero Section
+
+Headline: “🏆 The Continental Cup — Africa’s Biggest Online FIFA Showdown”
+
+Tagline: “One Continent. One Champion.”
+
+Subtext: “Powered by eSportsScenes — Africa’s Home of Esports.”
+
+Call-to-action button: “Join the Waiting List” → scrolls to sign-up form
+
+Background: Animated map of Africa with glowing connection lines between countries.
+
+Optional: Include floating logos of potential partners — MTN, Red Bull, PlayStation, Twitch, YouTube Gaming — faded slightly to indicate “in talks / partnership interest.”
+
+Add a small caption below:
+
+“We’re building Africa’s biggest online FIFA showdown — and we’re calling on brands like MTN, Red Bull, and PlayStation to help us make history.”
+
+2️⃣ About Section
+
+Title: “🎯 About the Tournament”
+
+Description:
+“The Continental Cup unites gamers from every corner of Africa in one electrifying digital arena. This isn’t just a tournament — it’s a movement celebrating Africa’s passion, skill, and gaming potential.”
+“Players compete online from their own setups, streaming live matches across Twitch, YouTube, and Facebook Gaming. From casuals to elites — everyone can represent their country and battle for continental glory.”
+
+Add animated icons or mini cards (🏆 Trophy, 🌍 Africa Map, 🎮 Game Controller).
+
+3️⃣ Mission & Vision
+
+Two futuristic cards with glowing borders:
+Mission: Build Africa’s largest, most credible, and inclusive online FIFA community.
+Vision: Make Africa a global esports powerhouse.
+
+Add subtle animated backdrop — African digital pattern or holographic globe.
+
+4️⃣ Core Values (as glowing icon cards)
+
+🕊️ Fair Play — “Integrity and respect drive every match.”
+
+🤝 Unity — “Bringing players together from all African nations.”
+
+🏆 Excellence — “We set a new standard for African esports.”
+
+💡 Innovation — “Pushing boundaries in how competitions are hosted and streamed.”
+
+🔥 Empowerment — “Creating real opportunities for African gamers.”
+
+5️⃣ Partners & Sponsors Section
+
+Title: “🤝 Partner With Us”
+
+Subheading:
+“We’re inviting bold brands to power the future of African esports.”
+
+Showcase potential partners with glowing placeholder logos:
+MTN, Red Bull, PlayStation, YouTube Gaming, Twitch, Nando’s, Intel, KFC, Heineken.
+
+Include button: “Become a Partner” (links to email: partnerships@esportscenes.com
+).
+
+Subtext: “Let’s make history together — one continent, one champion.”
+
+6️⃣ Call-to-Action (Waiting List)
+
+Section title: “🚀 Join the Continental Cup Waiting List”
+
+Copy:
+“Be among the first to compete for Africa’s ultimate FIFA crown. Limited early access slots available.”
+
+Input fields:
+
+PlayStation Username
+
+Full Name
+
+Email Address
+
+Phone Number
+
+Button: “Join the Waitlist” (animated glow effect)
+
+Add mini text: “Get notified first when registrations open.”
+
+7️⃣ Footer
+
+Logos: eSportsScenes + The Continental Cup
+
+Social icons: Instagram, TikTok, Twitch, YouTube, Twitter (@eSportsScenes)
+
+Tagline: “🎮 Powered by eSportsScenes — One Continent. One Champion.”
+
+Add small text:
+
+“Potential Partners: Red Bull | MTN | PlayStation | Twitch | YouTube Gaming”
+
+Include email link: info@esportscenes.com
+
+📱 Design Goals:
+
+Futuristic, clean, and mobile-first
+
+Dark theme with neon blue + gold gradients
+
+Bold typography (e.g. Orbitron, Rajdhani, or Exo 2)
+
+Use parallax scroll and motion effects (light trails, trophy shine, player silhouettes)
+
+Make the waitlist form visible without overwhelming the design
+
+⚡ End Goal:
+Create a landing page that screams “Africa’s Esports Revolution Is Coming” and gets visitors to sign up, follow, or partner.
