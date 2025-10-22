@@ -1,0 +1,76 @@
+import { SiInstagram, SiTiktok, SiTwitch, SiYoutube, SiX } from "react-icons/si";
+import { Mail } from "lucide-react";
+
+export default function Footer() {
+  const socialLinks = [
+    { icon: SiInstagram, label: "Instagram", url: "https://instagram.com/esportscenes" },
+    { icon: SiTiktok, label: "TikTok", url: "https://tiktok.com/@esportscenes" },
+    { icon: SiTwitch, label: "Twitch", url: "https://twitch.tv/esportscenes" },
+    { icon: SiYoutube, label: "YouTube", url: "https://youtube.com/@esportscenes" },
+    { icon: SiX, label: "Twitter", url: "https://twitter.com/esportscenes" },
+  ];
+
+  return (
+    <footer className="bg-card/30 border-t border-border/50 py-16 px-4 sm:px-6 lg:px-8" data-testid="footer">
+      <div className="max-w-7xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-12 mb-12">
+          <div>
+            <h3 className="font-heading text-2xl font-bold mb-4 bg-gradient-to-r from-primary to-gold bg-clip-text text-transparent">
+              The Continental Cup
+            </h3>
+            <p className="text-sm text-muted-foreground mb-4">
+              Africa's biggest online FIFA showdown
+            </p>
+            <p className="text-xs text-muted-foreground">
+              Powered by eSportsScenes
+            </p>
+          </div>
+          
+          <div>
+            <h4 className="font-heading text-sm font-bold mb-4 uppercase tracking-wider text-foreground">
+              Connect With Us
+            </h4>
+            <div className="flex gap-4">
+              {socialLinks.map((social, index) => (
+                <a
+                  key={index}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid={`link-social-${social.label.toLowerCase()}`}
+                  className="p-2 rounded-lg bg-background/50 border border-primary/20 hover-elevate active-elevate-2 transition-all duration-300"
+                  aria-label={social.label}
+                >
+                  <social.icon className="w-5 h-5 text-muted-foreground hover:text-primary transition-colors" />
+                </a>
+              ))}
+            </div>
+          </div>
+          
+          <div>
+            <h4 className="font-heading text-sm font-bold mb-4 uppercase tracking-wider text-foreground">
+              Get In Touch
+            </h4>
+            <a 
+              href="mailto:info@esportscenes.com"
+              data-testid="link-email"
+              className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+            >
+              <Mail className="w-4 h-4" />
+              info@esportscenes.com
+            </a>
+          </div>
+        </div>
+        
+        <div className="pt-8 border-t border-border/50">
+          <p className="text-center font-heading text-lg font-bold mb-4 text-gold">
+            One Continent. One Champion.
+          </p>
+          <p className="text-center text-xs text-muted-foreground">
+            Potential Partners: Red Bull | MTN | PlayStation | Twitch | YouTube Gaming
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
