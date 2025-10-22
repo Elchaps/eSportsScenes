@@ -11,8 +11,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-card/30 border-t border-border/50 py-16 px-4 sm:px-6 lg:px-8" data-testid="footer">
-      <div className="max-w-7xl mx-auto">
+    <footer className="bg-card/10 border-t border-border/30 py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden" data-testid="footer">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(0,200,255,0.08),transparent_50%)]"></div>
+      <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
             <h3 className="font-heading text-2xl font-bold mb-4 bg-gradient-to-r from-primary to-gold bg-clip-text text-transparent">
@@ -38,7 +39,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   data-testid={`link-social-${social.label.toLowerCase()}`}
-                  className="p-2 rounded-lg bg-background/50 border border-primary/20 hover-elevate active-elevate-2 transition-all duration-300"
+                  className="p-2 rounded-lg bg-background/20 border border-primary/30 hover-elevate active-elevate-2 transition-all duration-300 backdrop-blur-sm"
                   aria-label={social.label}
                 >
                   <social.icon className="w-5 h-5 text-muted-foreground hover:text-primary transition-colors" />

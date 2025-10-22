@@ -85,6 +85,10 @@ export default {
           DEFAULT: "hsl(var(--gold) / <alpha-value>)",
           foreground: "hsl(var(--gold-foreground) / <alpha-value>)",
         },
+        purple: {
+          DEFAULT: "hsl(var(--purple) / <alpha-value>)",
+          foreground: "hsl(var(--purple-foreground) / <alpha-value>)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)"],

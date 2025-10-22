@@ -45,10 +45,13 @@ export default function WaitlistForm() {
   return (
     <section 
       id="waitlist"
-      className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-gradient-to-br from-primary/10 via-background to-gold/10" 
+      className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-gradient-to-br from-primary/5 via-purple/5 to-gold/5" 
       data-testid="section-waitlist"
     >
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,200,0,0.1),transparent_60%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,200,0,0.12),transparent_60%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_80%,rgba(0,200,255,0.12),transparent_60%)]"></div>
+      <div className="absolute top-1/4 left-1/4 w-1/2 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+      <div className="absolute top-3/4 right-1/4 w-1/2 h-px bg-gradient-to-r from-transparent via-gold/30 to-transparent"></div>
       
       <div className="max-w-2xl mx-auto relative z-10">
         <div className="text-center mb-12">
@@ -64,7 +67,9 @@ export default function WaitlistForm() {
           </p>
         </div>
         
-        <div className="bg-card/50 backdrop-blur-sm border-2 border-primary/30 rounded-lg p-8 shadow-2xl shadow-primary/10">
+        <div className="bg-card/20 backdrop-blur-md border-2 border-primary/40 rounded-lg p-8 shadow-2xl shadow-primary/20 relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-purple/10 to-transparent rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+          <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <FormField
@@ -78,7 +83,7 @@ export default function WaitlistForm() {
                         {...field} 
                         placeholder="YourPSN_ID"
                         data-testid="input-playstation-username"
-                        className="bg-background/50 border-primary/30 focus:border-primary"
+                        className="bg-background/30 border-primary/40 focus:border-primary focus:shadow-lg focus:shadow-primary/20 backdrop-blur-sm"
                       />
                     </FormControl>
                     <FormMessage />
@@ -97,7 +102,7 @@ export default function WaitlistForm() {
                         {...field} 
                         placeholder="John Doe"
                         data-testid="input-full-name"
-                        className="bg-background/50 border-primary/30 focus:border-primary"
+                        className="bg-background/30 border-primary/40 focus:border-primary focus:shadow-lg focus:shadow-primary/20 backdrop-blur-sm"
                       />
                     </FormControl>
                     <FormMessage />
@@ -117,7 +122,7 @@ export default function WaitlistForm() {
                         type="email"
                         placeholder="you@example.com"
                         data-testid="input-email"
-                        className="bg-background/50 border-primary/30 focus:border-primary"
+                        className="bg-background/30 border-primary/40 focus:border-primary focus:shadow-lg focus:shadow-primary/20 backdrop-blur-sm"
                       />
                     </FormControl>
                     <FormMessage />
@@ -137,7 +142,7 @@ export default function WaitlistForm() {
                         type="tel"
                         placeholder="+234 800 000 0000"
                         data-testid="input-phone-number"
-                        className="bg-background/50 border-primary/30 focus:border-primary"
+                        className="bg-background/30 border-primary/40 focus:border-primary focus:shadow-lg focus:shadow-primary/20 backdrop-blur-sm"
                       />
                     </FormControl>
                     <FormMessage />
@@ -150,9 +155,10 @@ export default function WaitlistForm() {
                 size="lg"
                 disabled={form.formState.isSubmitting || isSubmitted}
                 data-testid="button-submit-waitlist"
-                className="w-full bg-gradient-to-r from-primary to-gold hover:from-primary/90 hover:to-gold/90 text-primary-foreground font-heading font-bold text-lg py-6 h-auto shadow-lg shadow-primary/20"
+                className="relative w-full bg-gradient-to-r from-primary via-purple to-gold hover:from-primary/90 hover:via-purple/90 hover:to-gold/90 text-primary-foreground font-heading font-bold text-lg py-6 h-auto shadow-2xl shadow-primary/30 border border-primary/50"
               >
-                {isSubmitted ? "You're on the list!" : "Join the Waitlist"}
+                <span className="relative z-10">{isSubmitted ? "You're on the list!" : "Join the Waitlist"}</span>
+                <div className="absolute inset-0 bg-gradient-to-r from-primary/0 via-white/20 to-primary/0 blur-xl opacity-50"></div>
               </Button>
               
               <p className="text-xs text-center text-muted-foreground">

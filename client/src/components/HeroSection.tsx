@@ -13,15 +13,18 @@ export default function HeroSection({ onJoinWaitlist }: HeroSectionProps) {
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${africaMapImage})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/80 to-background"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-background/95 via-background/90 to-background"></div>
       </div>
       
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(0,200,255,0.1),transparent_50%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(0,200,255,0.15),transparent_40%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_60%,rgba(187,107,217,0.1),transparent_40%)]"></div>
+      <div className="absolute top-0 left-1/4 w-px h-full bg-gradient-to-b from-transparent via-primary/30 to-transparent"></div>
+      <div className="absolute top-0 right-1/3 w-px h-full bg-gradient-to-b from-transparent via-purple/20 to-transparent"></div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/10 mb-8 animate-pulse">
-          <Trophy className="w-4 h-4 text-gold" />
-          <span className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Africa's Premier Esports Event</span>
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/40 bg-gradient-to-r from-primary/5 via-purple/5 to-gold/5 mb-8 backdrop-blur-sm shadow-lg shadow-primary/10">
+          <Trophy className="w-4 h-4 text-gold animate-pulse" />
+          <span className="text-sm font-medium text-foreground/80 uppercase tracking-wider">Africa's Premier Esports Event</span>
         </div>
         
         <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
@@ -46,9 +49,10 @@ export default function HeroSection({ onJoinWaitlist }: HeroSectionProps) {
           size="lg" 
           onClick={onJoinWaitlist}
           data-testid="button-join-waitlist-hero"
-          className="bg-gradient-to-r from-primary to-gold hover:from-primary/90 hover:to-gold/90 text-primary-foreground font-heading font-bold text-lg px-8 py-6 h-auto shadow-lg shadow-primary/20 animate-pulse"
+          className="relative bg-gradient-to-r from-primary via-purple to-gold hover:from-primary/90 hover:via-purple/90 hover:to-gold/90 text-primary-foreground font-heading font-bold text-lg px-8 py-6 h-auto shadow-2xl shadow-primary/30 border border-primary/50"
         >
-          Join the Waiting List
+          <span className="relative z-10">Join the Waiting List</span>
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/0 via-white/20 to-primary/0 blur-xl opacity-50"></div>
         </Button>
         
         <div className="mt-16 pt-16 border-t border-border/50">

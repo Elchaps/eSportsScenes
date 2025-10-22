@@ -22,7 +22,9 @@ export default function AboutSection() {
 
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden" data-testid="section-about">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(0,200,255,0.05),transparent_50%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(0,200,255,0.08),transparent_50%)]"></div>
+      <div className="absolute top-1/2 left-0 w-1/2 h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+      <div className="absolute top-1/4 right-0 w-1/3 h-px bg-gradient-to-r from-transparent via-purple/20 to-transparent"></div>
       
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-center mb-16">
@@ -50,10 +52,11 @@ export default function AboutSection() {
               <Card 
                 key={index}
                 data-testid={`card-feature-${index}`}
-                className="p-6 bg-card/50 backdrop-blur-sm border-primary/20 hover-elevate active-elevate-2 transition-all duration-300"
+                className="p-6 bg-card/30 backdrop-blur-sm border-primary/30 hover-elevate active-elevate-2 transition-all duration-300 relative overflow-hidden group"
               >
-                <div className="flex flex-col items-center text-center gap-3">
-                  <div className="p-4 rounded-lg bg-gradient-to-br from-primary/20 to-gold/20 border border-primary/30">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-purple/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="flex flex-col items-center text-center gap-3 relative z-10">
+                  <div className="p-4 rounded-lg bg-gradient-to-br from-primary/20 via-purple/20 to-gold/20 border border-primary/40 shadow-lg shadow-primary/20">
                     <feature.icon className="w-8 h-8 text-primary" />
                   </div>
                   <h3 className="font-heading font-bold text-xl">{feature.title}</h3>

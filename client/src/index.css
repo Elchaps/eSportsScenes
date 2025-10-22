@@ -74,6 +74,9 @@
   --gold: 45 95% 60%;
   --gold-foreground: 240 8% 8%;
   
+  --purple: 270 85% 65%;
+  --purple-foreground: 240 8% 8%;
+  
   --chart-1: 200 95% 45%;
   --chart-2: 45 95% 50%;
   --chart-3: 280 85% 48%;
@@ -134,65 +137,68 @@
   --opaque-button-border-intensity: 9;  /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(0,200,255, .06);
+  --elevate-2: rgba(0,200,255, .12);
 
-  --background: 240 8% 8%;
+  --background: 240 15% 4%;
 
-  --foreground: 0 0% 98%;
+  --foreground: 0 0% 95%;
 
-  --border: 240 6% 18%;
+  --border: 240 10% 12%;
 
-  --card: 240 6% 12%;
+  --card: 240 12% 6%;
 
-  --card-foreground: 0 0% 98%;
+  --card-foreground: 0 0% 95%;
 
-  --card-border: 240 6% 16%;
+  --card-border: 240 15% 10%;
 
-  --sidebar: 240 6% 10%;
+  --sidebar: 240 12% 5%;
 
-  --sidebar-foreground: 0 0% 98%;
+  --sidebar-foreground: 0 0% 95%;
 
-  --sidebar-border: 240 6% 14%;
+  --sidebar-border: 240 15% 8%;
 
-  --sidebar-primary: 200 95% 45%;
+  --sidebar-primary: 200 95% 55%;
 
-  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-primary-foreground: 240 15% 4%;
 
-  --sidebar-accent: 240 8% 16%;
+  --sidebar-accent: 240 15% 10%;
 
-  --sidebar-accent-foreground: 0 0% 98%;
+  --sidebar-accent-foreground: 0 0% 95%;
 
   --sidebar-ring: 200 95% 55%;
 
-  --popover: 240 6% 14%;
+  --popover: 240 12% 8%;
 
-  --popover-foreground: 0 0% 98%;
+  --popover-foreground: 0 0% 95%;
 
-  --popover-border: 240 6% 20%;
+  --popover-border: 240 15% 12%;
 
-  --primary: 200 95% 45%;
+  --primary: 200 95% 55%;
 
-  --primary-foreground: 0 0% 98%;
+  --primary-foreground: 240 15% 4%;
 
-  --secondary: 240 5% 18%;
+  --secondary: 240 10% 12%;
 
-  --secondary-foreground: 0 0% 98%;
+  --secondary-foreground: 0 0% 95%;
 
-  --muted: 240 8% 16%;
+  --muted: 240 12% 10%;
 
-  --muted-foreground: 240 5% 70%;
+  --muted-foreground: 240 8% 65%;
 
-  --accent: 240 12% 18%;
+  --accent: 240 15% 12%;
 
-  --accent-foreground: 0 0% 98%;
+  --accent-foreground: 0 0% 95%;
 
   --destructive: 0 84% 35%;
 
-  --destructive-foreground: 0 0% 98%;
+  --destructive-foreground: 0 0% 95%;
 
-  --input: 240 8% 30%;
+  --input: 240 12% 18%;
   --ring: 200 95% 55%;
+  
+  --purple: 270 85% 65%;
+  --purple-foreground: 240 15% 4%;
   --chart-1: 200 95% 65%;
   --chart-2: 45 95% 65%;
   --chart-3: 280 85% 68%;
@@ -244,6 +250,10 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+  }
+  
+  html {
+    @apply dark;
   }
 }
 
